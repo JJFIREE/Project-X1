@@ -8,7 +8,7 @@
   <h3 align="center">ProjectX1</h3>
 
   <p align="center">
-    A very simple way to track issues in a project, and collaborate with your colleagues and clients
+    A very simple way to track issues in a project, and collaborate with your colleagues and clients.
     <br />
     <a href="https://github.com/JJFIREE/Project-X1"><strong>Visit »</strong></a>
     <br />
